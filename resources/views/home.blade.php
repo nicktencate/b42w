@@ -217,12 +217,11 @@
         <div class="row featurette">
             <div class="col-md-7">
                 <h2 class="featurette-heading fw-normal lh-1">
-                    First featurette heading.
-                    <span class="text-body-secondary">It’ll blow your mind.</span>
+                    Alle servers in Nederland.
+                    <span class="text-body-secondary">Zonder cloud.</span>
                 </h2>
                 <p class="lead">
-                    Some great placeholder content for the first featurette here.
-                    Imagine some exciting prose here.
+                    Wij vinden het belangrijk dat je precies weet waar je aan toen ben en wat er met jouw gegevens gebeurt. Bij onze intake zullen we bespreken wat jou het best uit komt.
                 </p>
             </div>
             <div class="col-md-5">
@@ -251,13 +250,11 @@
         <div class="row featurette">
             <div class="col-md-7 order-md-2">
                 <h2 class="featurette-heading fw-normal lh-1">
-                    Oh yeah, it’s that good.
-                    <span class="text-body-secondary">See for yourself.</span>
+                    Compliance
+                    <span class="text-body-secondary">NEN7510, BIO, ISO 27001</span>
                 </h2>
                 <p class="lead">
-                    Another featurette? Of course. More placeholder content here to
-                    give you an idea of how this layout would work with some actual
-                    real-world content in place.
+                    Heeft jou dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.
                 </p>
             </div>
             <div class="col-md-5 order-md-1">
@@ -286,14 +283,11 @@
         <div class="row featurette">
             <div class="col-md-7">
                 <h2 class="featurette-heading fw-normal lh-1">
-                    And lastly, this one.
-                    <span class="text-body-secondary">Checkmate.</span>
+                    Nog vragen?
+                    <span class="text-body-secondary">Of gelijk onboarden?</span>
                 </h2>
                 <p class="lead">
-                    And yes, this is the last block of representative placeholder
-                    content. Again, not really intended to be actually read, simply
-                    here to give you a better view of what this would look like with
-                    some actual content. Your content.
+                    Hebben we je interesse gewekt en wil je graag jou applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
                 </p>
             </div>
             <div class="col-md-5">
