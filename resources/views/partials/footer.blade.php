@@ -3,6 +3,6 @@
         <a href="{{ route('privacy') }}">Privacy</a> &middot; <a href="{{ route('cookies') }}">Cookies</a> &middot; <a href="{{ route('about_us') }}">Over Ons</a>
     </p>
     <p>
-        Beheer42 is onderdeel van New Technology Connections B.V.
+        Beheer42
     </p>
 </footer>

@@ -1,7 +1,7 @@
 <header data-bs-theme="dark">
     <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">Beheer42</a>
+            <a class="navbar-brand" href="#"><img src="{{ asset('images/header_logo.png') }}" alt="Beheer42" /></a>
             <button
                 class="navbar-toggler"
                 type="button"
