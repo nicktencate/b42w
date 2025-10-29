@@ -73,7 +73,7 @@
                     <div class="carousel-caption">
                         <h1>Altijd Online.</h1>
                         <p>
-                            In 2025 is de verwachting dat je dienst altijd beschikbaar is. Daar zorgen wij voor.
+                            In 2025 is de verwachting dat jouw dienst altijd beschikbaar is. Daar zorgen wij voor.
                         </p>
                         <p><a class="btn btn-lg btn-primary" href="/availability">Meer weten over beschikbaarheid?</a></p>
                     </div>
@@ -177,7 +177,7 @@
                 </svg>
                 <h2 class="fw-normal">Opensource Hosting</h2>
                 <p>
-                    Wil je graag je eigen instantie van een opensource project zoals Zammad of Nextcloud? Kijk dan niet verder!
+                    Wil je graag je eigen instantie van een open-source project zoals Zammad of Nextcloud? Kijk dan niet verder!
                 </p>
                 <p>
                     <a class="btn btn-secondary" href="#">Meer informatie &raquo;</a>
@@ -221,7 +221,7 @@
                     <span class="text-body-secondary">Zonder cloud.</span>
                 </h2>
                 <p class="lead">
-                    Wij vinden het belangrijk dat je precies weet waar je aan toen ben en wat er met jouw gegevens gebeurt. Bij onze intake zullen we bespreken wat jou het best uit komt.
+                    Wij vinden het belangrijk dat je precies weet waar je aan toe bent en wat er met jouw gegevens gebeurt. Bij onze intake zullen we bespreken wat jou het beste uit komt.
                 </p>
             </div>
             <div class="col-md-5">
@@ -287,7 +287,7 @@
                     <span class="text-body-secondary">Of gelijk onboarden?</span>
                 </h2>
                 <p class="lead">
-                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
+                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="mailto:info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
                 </p>
             </div>
             <div class="col-md-5">
