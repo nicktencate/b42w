@@ -44,7 +44,7 @@
                 </svg>
                 <div class="container">
                     <div class="carousel-caption text-start">
-                        <h1>Jou data, onze diensten.</h1>
+                        <h1>Jouw data, onze diensten.</h1>
                         <p class="opacity-75">
                             Bij Beheer42 blijf je altijd eigenaar van je eigen data en bepaal je zelf met welke partners je deze deelt.
                         </p>
@@ -73,7 +73,7 @@
                     <div class="carousel-caption">
                         <h1>Altijd Online.</h1>
                         <p>
-                            In 2025 is de verwachting dat je dienst altijd beschikbaar is. Daar zorgen wij voor.
+                            In 2025 is de verwachting dat jouw dienst altijd beschikbaar is. Daar zorgen wij voor.
                         </p>
                         <p><a class="btn btn-lg btn-primary" href="/availability">Meer weten over beschikbaarheid?</a></p>
                     </div>
@@ -177,7 +177,7 @@
                 </svg>
                 <h2 class="fw-normal">Opensource Hosting</h2>
                 <p>
-                    Wil je graag je eigen instantie van een opensource project zoals Zammad of Nextcloud? Kijk dan niet verder!
+                    Wil je graag je eigen instantie van een open-source project zoals Zammad of Nextcloud? Kijk dan niet verder!
                 </p>
                 <p>
                     <a class="btn btn-secondary" href="#">Meer informatie &raquo;</a>
@@ -221,7 +221,7 @@
                     <span class="text-body-secondary">Zonder cloud.</span>
                 </h2>
                 <p class="lead">
-                    Wij vinden het belangrijk dat je precies weet waar je aan toen ben en wat er met jouw gegevens gebeurt. Bij onze intake zullen we bespreken wat jou het best uit komt.
+                    Wij vinden het belangrijk dat je precies weet waar je aan toe bent en wat er met jouw gegevens gebeurt. Bij onze intake zullen we bespreken wat jou het beste uit komt.
                 </p>
             </div>
             <div class="col-md-5">
@@ -254,7 +254,7 @@
                     <span class="text-body-secondary">NEN7510, BIO, ISO 27001</span>
                 </h2>
                 <p class="lead">
-                    Heeft jou dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.
+                    Heeft jouw dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.
                 </p>
             </div>
             <div class="col-md-5 order-md-1">
@@ -287,7 +287,7 @@
                     <span class="text-body-secondary">Of gelijk onboarden?</span>
                 </h2>
                 <p class="lead">
-                    Hebben we je interesse gewekt en wil je graag jou applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
+                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="mailto:info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
                 </p>
             </div>
             <div class="col-md-5">
