@@ -44,7 +44,7 @@
                 </svg>
                 <div class="container">
                     <div class="carousel-caption text-start">
-                        <h1>Jou data, onze diensten.</h1>
+                        <h1>Jouw data, onze diensten.</h1>
                         <p class="opacity-75">
                             Bij Beheer42 blijf je altijd eigenaar van je eigen data en bepaal je zelf met welke partners je deze deelt.
                         </p>
@@ -254,7 +254,7 @@
                     <span class="text-body-secondary">NEN7510, BIO, ISO 27001</span>
                 </h2>
                 <p class="lead">
-                    Heeft jou dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.
+                    Heeft jouw dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.
                 </p>
             </div>
             <div class="col-md-5 order-md-1">
@@ -287,7 +287,7 @@
                     <span class="text-body-secondary">Of gelijk onboarden?</span>
                 </h2>
                 <p class="lead">
-                    Hebben we je interesse gewekt en wil je graag jou applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
+                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
                 </p>
             </div>
             <div class="col-md-5">
