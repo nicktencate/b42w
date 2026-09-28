@@ -18,6 +18,7 @@
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="#">Home</a>
                     </li>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('last_minute_hosting') }}">"Gisteren" Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('managed_hosting') }}">Managed Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('opensource_hosting') }}">Open Source Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('monitoring') }}">Monitoring</a></li>

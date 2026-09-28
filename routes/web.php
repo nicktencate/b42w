@@ -12,6 +12,7 @@ Route::view('/cookies', 'cookies')->name('cookies');
 Route::view('/about_us', 'about_us')->name('about_us');
 
 // Services
+Route::view('/last_minute_hosting', 'last_minute_hosting')->name('last_minute_hosting');
 Route::view('/managed_hosting', 'managed_hosting')->name('managed_hosting');
 Route::view('/opensource_hosting', 'opensource_hosting')->name('opensource_hosting');
 Route::view('/monitoring', 'monitoring')->name('monitoring');
