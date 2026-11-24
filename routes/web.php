@@ -11,6 +11,7 @@ Route::withoutMiddleware([StartSession::class, PreventRequestForgery::class, Sha
     Route::get('/', [HomeController::class, 'index'])->name('home');
 
     // General pages
+    Route::view('/terms_and_conditions', 'terms_and_conditions')->name('terms_and_conditions');
     Route::view('/privacy', 'privacy')->name('privacy');
     Route::view('/cookies', 'cookies')->name('cookies');
     Route::view('/about_us', 'about_us')->name('about_us');

@@ -1,7 +1,7 @@
 <header data-bs-theme="dark">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&amp;family=Montserrat&amp;display=swap">
+    <link rel="stylesheet" href="{{ asset('fonts/header.css') }}">
     <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
-        <div class="container-fluid">
+        <div class="container">
             <a class="navbar-brand" href="#"><span style="font-family: 'Montserrat', sans-serif">Beheer</span><span style="color: #34A8EB; font-family: 'Inter', sans-serif">42</span></a>
             <button
                 class="navbar-toggler"
@@ -19,7 +19,6 @@
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="/">Home</a>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="{{ route('last_minute_hosting') }}">"Gisteren" Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('managed_hosting') }}">Managed Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('opensource_hosting') }}">Open Source Hosting</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('monitoring') }}">Monitoring</a></li>

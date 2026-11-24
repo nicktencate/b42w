@@ -3,6 +3,7 @@
 @section('title', 'Home')
 
 @section('content')
+    <div class="container">
     <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
         <div class="carousel-indicators">
             <button
@@ -102,62 +103,52 @@
             <span class="visually-hidden">Next</span>
         </button>
     </div>
-    <!-- Marketing messaging and featurettes
-================================================== -->
-    <!-- Wrap the rest of the page in another container to center all the content. -->
+    </div>
     <div class="container marketing">
-        <!-- Three columns of text below the carousel -->
         <div class="row">
             <div class="col-lg-4">
-                <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
-                     height="140"
-                     preserveAspectRatio="xMidYMid slice"
-                     role="img"
-                     width="140"
-                     src="{{ asset('images/circle_managed_hosting.png') }}" alt="Monitoring Graphic" />
-                <h2 class="fw-normal">Managed Hosting</h2>
-                <p>
-                    Eigen hardware of software maar geen eigen team wat het beheer uitvoert? Dan nemen wij deze taak graag op ons.
-                </p>
-                <p>
-                    <a class="btn btn-secondary" href="#">Meer informatie &raquo;</a>
-                </p>
+                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                    <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
+                         height="140"
+                         preserveAspectRatio="xMidYMid slice"
+                         role="img"
+                         width="140"
+                         src="{{ asset('images/circle_managed_hosting.png') }}" alt="Monitoring Graphic" />
+                    <h2 class="fw-normal">Managed Hosting</h2>
+                    <p>
+                        Eigen hardware of software maar geen eigen team wat het beheer uitvoert? Dan nemen wij deze taak graag op ons.
+                    </p>
+                </a>
             </div>
-            <!-- /.col-lg-4 -->
             <div class="col-lg-4">
-                <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle rounded-3"
-                     height="140"
-                     preserveAspectRatio="xMidYMid slice"
-                     role="img"
-                     width="140"
-                     src="{{ asset('images/circle_opensource.png') }}" alt="Open Source Graphic" />
-                <h2 class="fw-normal">Opensource Hosting</h2>
-                <p>
-                    Wil je graag je eigen instantie van een open-source project zoals Zammad of Nextcloud? Kijk dan niet verder!
-                </p>
-                <p>
-                    <a class="btn btn-secondary" href="#">Meer informatie &raquo;</a>
-                </p>
+                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                    <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle rounded-3"
+                         height="140"
+                         preserveAspectRatio="xMidYMid slice"
+                         role="img"
+                         width="140"
+                         src="{{ asset('images/circle_opensource.png') }}" alt="Open Source Graphic" />
+                    <h2 class="fw-normal">Opensource Hosting</h2>
+                    <p>
+                        Wil je graag je eigen instantie van een open-source project zoals Zammad of Nextcloud? Kijk dan niet verder!
+                    </p>
+                </a>
             </div>
-            <!-- /.col-lg-4 -->
             <div class="col-lg-4">
-                <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
-                     height="140"
-                     preserveAspectRatio="xMidYMid slice"
-                     role="img"
-                     width="140"
-                     src="{{ asset('images/circle_monitoring.png') }}" alt="Monitoring Graphic" />
-                <h2 class="fw-normal">Maatwerk Monitoring</h2>
-                <p>
-                    Een uitgebreide melding krijgen als je website of applicatie het niet meer doet? Kijk hier naar onze mogelijkheden.
-                </p>
-                <p>
-                    <a class="btn btn-secondary" href="#">Meer informatie &raquo;</a>
-                </p>
+                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                    <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
+                         height="140"
+                         preserveAspectRatio="xMidYMid slice"
+                         role="img"
+                         width="140"
+                         src="{{ asset('images/circle_monitoring.png') }}" alt="Monitoring Graphic" />
+                    <h2 class="fw-normal">Maatwerk Monitoring</h2>
+                    <p>
+                        Een uitgebreide melding krijgen als je website of applicatie het niet meer doet? Kijk hier naar onze mogelijkheden.
+                    </p>
+                </a>
             </div>
-            <!-- /.col-lg-4 -->
         </div>
-        <!-- /.row -->
         <!-- START THE FEATURETTES -->
         <hr class="featurette-divider" />
         <div class="row featurette">
