@@ -39,10 +39,7 @@
                     <div class="carousel-caption carousel-caption-background text-start">
                         <h1>Jouw data, onze diensten.</h1>
                         <p class="opacity-75">
-                            Bij Beheer42 blijf je altijd eigenaar van je eigen data en bepaal je zelf met welke partners je deze deelt.
-                        </p>
-                        <p>
-                            <a class="btn btn-lg btn-primary" href="/data_ownership">Meer weten?</a>
+                            Je blijft altijd eigenaar van je eigen data en je bepaalt je zelf met welke partners je deze deelt.
                         </p>
                     </div>
                 </div>
@@ -60,7 +57,6 @@
                         <p>
                             In 2026 is de verwachting dat jouw dienst altijd beschikbaar is. Daar zorgen wij voor.
                         </p>
-                        <p><a class="btn btn-lg btn-primary" href="/availability">Meer weten over beschikbaarheid?</a></p>
                     </div>
                 </div>
             </div>
@@ -75,10 +71,7 @@
                     <div class="carousel-caption carousel-caption-background text-end">
                         <h1>Ervaring boven alles.</h1>
                         <p>
-                            Bij Beheer42 hebben we meer dan 100 jaar ervaring met het hosten van applicaties.
-                        </p>
-                        <p>
-                            <a class="btn btn-lg btn-primary" href="/experience">Wil je weten waarom dit belangrijk is?</a>
+                            We hebben meer dan 100 jaar ervaring met het hosten van applicaties.
                         </p>
                     </div>
                 </div>
