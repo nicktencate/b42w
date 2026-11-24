@@ -29,7 +29,7 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <image class="bd-placeholder-img"
+                <img class="bd-placeholder-img"
                        height="100%"
                        preserveAspectRatio="xMidYMid slice"
                        role="img"
@@ -38,14 +38,14 @@
                 <div class="container">
                     <div class="carousel-caption carousel-caption-background text-start">
                         <h1>Jouw data, onze diensten.</h1>
-                        <p class="opacity-75">
+                        <p>
                             Je blijft altijd eigenaar van je eigen data en je bepaalt je zelf met welke partners je deze deelt.
                         </p>
                     </div>
                 </div>
             </div>
             <div class="carousel-item">
-                <image class="bd-placeholder-img"
+                <img class="bd-placeholder-img"
                        height="100%"
                        preserveAspectRatio="xMidYMid slice"
                        role="img"
@@ -61,7 +61,7 @@
                 </div>
             </div>
             <div class="carousel-item">
-                <image class="bd-placeholder-img"
+                <img class="bd-placeholder-img"
                        height="100%"
                        preserveAspectRatio="xMidYMid slice"
                        role="img"
@@ -98,9 +98,15 @@
     </div>
     </div>
     <div class="container marketing">
-        <div class="row">
+        <div class="section-intro">
+            <p class="section-eyebrow">Ons motto</p>
+            <h2>De techniek geregeld, ruimte voor jouw ambities.</h2>
+            <p>Korte lijntjes, meedenkend, en op elk niveau.</p>
+        </div>
+        <div class="row g-4">
+            <p class="section-eyebrow">Onze diensten</p>
             <div class="col-lg-4">
-                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                <a class="service-card d-block h-100 text-reset text-decoration-none" href="{{ route('managed_hosting') }}">
                     <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
                          height="140"
                          preserveAspectRatio="xMidYMid slice"
@@ -114,7 +120,7 @@
                 </a>
             </div>
             <div class="col-lg-4">
-                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                <a class="service-card d-block h-100 text-reset text-decoration-none" href="{{ route('opensource_hosting') }}">
                     <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle rounded-3"
                          height="140"
                          preserveAspectRatio="xMidYMid slice"
@@ -128,7 +134,7 @@
                 </a>
             </div>
             <div class="col-lg-4">
-                <a class="d-block h-100 text-reset text-decoration-none" href="#">
+                <a class="service-card d-block h-100 text-reset text-decoration-none" href="{{ route('monitoring') }}">
                     <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
                          height="140"
                          preserveAspectRatio="xMidYMid slice"

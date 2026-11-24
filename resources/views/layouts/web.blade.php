@@ -7,7 +7,7 @@
     <title>Beheer42 - @hasSection('title') @yield('title') - @endif</title>
     @vite(['resources/sass/app.scss', 'resources/js/app.js'])
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100" data-bs-theme="dark">
 @include('partials.header')
 <main id="main-content" class="flex-grow-1">
     @yield('content')
