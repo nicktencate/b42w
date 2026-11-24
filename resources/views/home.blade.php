@@ -39,7 +39,7 @@
                     <div class="carousel-caption carousel-caption-background text-start">
                         <h1>Jouw data, onze diensten.</h1>
                         <p>
-                            Je blijft altijd eigenaar van je eigen data en je bepaalt je zelf met welke partners je deze deelt.
+                            Je blijft altijd eigenaar van je gegevens en bepaalt zelf met welke partners je die deelt.
                         </p>
                     </div>
                 </div>
@@ -71,7 +71,7 @@
                     <div class="carousel-caption carousel-caption-background text-end">
                         <h1>Ervaring boven alles.</h1>
                         <p>
-                            We hebben meer dan 100 jaar ervaring met het hosten van applicaties.
+                            We hebben gezamenlijk meer dan 100 jaar ervaring met het hosten van applicaties.
                         </p>
                     </div>
                 </div>
@@ -104,7 +104,7 @@
             <p>Korte lijntjes, meedenkend, en op elk niveau.</p>
         </div>
         <div class="row g-4">
-            <p class="section-eyebrow">Onze diensten</p>
+            <p class="section-eyebrow">Onze basis diensten</p>
             <div class="col-lg-4">
                 <a class="service-card d-block h-100 text-reset text-decoration-none" href="{{ route('managed_hosting') }}">
                     <img class="bd-placeholder-img rounded-circle border border-dark-subtle rounded-circle"
