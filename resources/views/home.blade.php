@@ -174,7 +174,7 @@
             <div class="col-md-7 order-md-2">
                 <h2 class="featurette-heading fw-normal lh-1">
                     Compliance
-                    <span class="text-body-secondary">NEN7510, BIO, ISO 27001</span>
+                    <span class="text-body-secondary">NEN7510, BIO, NIS2</span>
                 </h2>
                 <p class="lead">
                     Heeft jouw dienst bepaalde compliance eisen? Geen probleem. Wij zorgen er voor dat we alle documentatie netjes aanleveren.

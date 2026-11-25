@@ -28,5 +28,5 @@ Route::withoutMiddleware([StartSession::class, PreventRequestForgery::class, Sha
     Route::view('/data_ownership', 'data_ownership')->name('data_ownership');
 
     // Status page
-    Route::view('/status', 'monitoring')->name('status');
+    Route::view('/status', 'status')->name('status');
 });
