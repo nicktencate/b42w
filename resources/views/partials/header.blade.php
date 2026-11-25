@@ -24,7 +24,7 @@
                     <li class="nav-item"><a class="nav-link {{ request()->is('contact') ? 'active' : ''}}" href="{{ route('contact') }}">Contact</a></li>
                 </ul>
                 <ul class="navbar-nav ms-auto mb-2 mb-md-0">
-                    <li class="nav-item"><a class="nav-link {{ request()->is('status') ? 'active' : ''}}" href="{{ route('status') }}">Netwerk Status</a></li>
+                    <li class="nav-item"><a class="nav-link {{ request()->is('status') ? 'active' : ''}}" href="{{ route('status') }}">Status</a></li>
                 </ul>
             </div>
         </div>
