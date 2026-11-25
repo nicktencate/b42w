@@ -197,7 +197,7 @@
                     <span class="text-body-secondary">Of gelijk onboarden?</span>
                 </h2>
                 <p class="lead">
-                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje of stuur een email naar <a href="mailto:info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
+                    Hebben we je interesse gewekt en wil je graag jouw applicatie bij ons laten draaien? Geef ons dan een belletje op <a href="tel:+31852012141">085-201-2141</a> of stuur een email naar <a href="mailto:info@beheer42.nl">info@beheer42.nl</a>. Voor storingen zijn we 7 dagen per week 24 uur per dag bereikbaar, onze experts streven er naar om alle andere vragen binnen 1 werkdag te beantwoorden.
                 </p>
             </div>
             <div class="col-md-5">

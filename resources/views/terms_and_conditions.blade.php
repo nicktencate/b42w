@@ -1,6 +1,6 @@
 @extends('layouts.web')
 
-@section('title', 'Cookies')
+@section('title', 'Algemene voorwaarden')
 
 @section('content')
     <div class="container marketing py-5">
