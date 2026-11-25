@@ -3,6 +3,22 @@
 
 This repository contains the code of the beheer42 website.
 
+## Install
+
+- Install PHP 8.4+
+- Install composer and run `composer install`
+- Install NPM and run `npm run build`
+- Its Laravel, so set every request to go to the index
+
+
+```
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]
+```
 
 ## Security Vulnerabilities
 
