@@ -869,6 +869,10 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     backdrop-filter: blur(16px);
 }
 
+.site-nav .navbar-nav {
+    gap: .375rem;
+}
+
 .site-nav .nav-link {
     border-radius: .5rem;
     font-weight: 600;
