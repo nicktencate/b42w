@@ -22,7 +22,7 @@
                 <div class="home-dashboard-item"><span>01 / Hosting</span><strong>Beheer dat bij je past</strong></div>
                 <div class="home-dashboard-item"><span>02 / Data</span><strong>Jij houdt de regie</strong></div>
                 <div class="home-dashboard-item"><span>03 / Monitoring</span><strong>Inzicht in je applicaties</strong></div>
-                <div class="home-dashboard-footer"><span aria-hidden="true">&gt;_</span> De techniek geregeld, samen met jou.</div>
+                <div class="home-dashboard-footer"><span aria-hidden="true">&gt;_</span> De techniek geregeld.</div>
             </div>
             <ul class="home-highlights" aria-label="Onze voordelen">
                 <li>

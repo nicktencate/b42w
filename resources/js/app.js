@@ -5,7 +5,9 @@ const themeToggle = document.querySelector('.theme-toggle');
 if (themeToggle) {
     const updateToggle = () => {
         const isLight = document.documentElement.dataset.bsTheme === 'light';
-        themeToggle.textContent = isLight ? 'Donkere modus' : 'Lichte modus';
+        const label = isLight ? 'Donkere modus' : 'Lichte modus';
+        themeToggle.setAttribute('aria-label', label);
+        themeToggle.title = label;
     };
 
     updateToggle();

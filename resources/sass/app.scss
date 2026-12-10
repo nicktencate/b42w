@@ -11,7 +11,6 @@ $primary: #34A8EB;
 @use 'bootstrap/scss/bootstrap';
 
 body {
-    padding-top: 5rem;
     background: #101820;
     color: #e9f1f7;
     font-family: 'Inter', sans-serif;
@@ -781,13 +780,26 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 }
 
 .theme-toggle {
-    padding: .45rem .7rem;
+    padding: .5rem;
     border: 1px solid #59809a;
     border-radius: .5rem;
     background: transparent;
     color: #e9f1f7;
-    font-size: .85rem;
-    font-weight: 600;
+}
+
+.theme-toggle svg {
+    display: block;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.theme-toggle .theme-icon-moon,
+[data-bs-theme='light'] .theme-toggle .theme-icon-sun {
+    display: none;
+}
+
+[data-bs-theme='light'] .theme-toggle .theme-icon-moon {
+    display: block;
 }
 
 .theme-toggle:focus-visible {
@@ -820,8 +832,14 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     outline-offset: 3px;
 }
 
+.marketing.py-5 {
+    padding-top: 0 !important;
+}
+
 .marketing > .section-intro:first-child {
     max-width: none;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     padding: clamp(2rem, 5vw, 4rem) 1.5rem;
     border-bottom: 1px solid #31495c;
     background: radial-gradient(circle at 50% 20%, rgba(52, 168, 235, .18), transparent 55%),
@@ -858,17 +876,19 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 }
 
 .site-footer {
-    padding: 2.5rem 0;
+    padding: 1.25rem 0;
     border-top: 1px solid #293d50;
     background: #0b1424;
+    font-size: .8125rem;
 }
 
 .site-footer-inner,
+.site-footer-brand,
 .site-footer-links {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 1rem 2rem;
+    gap: .5rem 1.25rem;
 }
 
 .site-footer-inner {
@@ -880,7 +900,7 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 }
 
 .site-footer p {
-    margin: .5rem 0 0;
+    margin: 0;
     color: #b7c8d4;
 }
 
