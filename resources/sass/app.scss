@@ -270,6 +270,10 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     margin-bottom: .5rem;
 }
 
+.contact-card .contact-card-intro {
+    margin-bottom: 1.25rem;
+}
+
 .contact-card-link {
     font-size: clamp(1.1rem, 2vw, 1.35rem);
     font-weight: 700;
@@ -287,6 +291,58 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 
 .contact-card-details strong {
     color: #e9f1f7;
+}
+
+.contact-options {
+    margin-top: .5rem;
+}
+
+.contact-company {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+    margin-top: 1.5rem;
+    padding: clamp(1.5rem, 3vw, 2rem);
+    border: 1px solid #405d72;
+    border-radius: 1rem;
+    background: #17283b;
+}
+
+.contact-company-heading {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.contact-company-heading .section-eyebrow {
+    margin-bottom: .25rem;
+}
+
+.contact-company h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.contact-company-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 3rem;
+    margin: 0;
+}
+
+.contact-company-details dt {
+    margin-bottom: .25rem;
+    color: #b7c8d4;
+    font-size: .85rem;
+    font-weight: 500;
+}
+
+.contact-company-details dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
 }
 
 .featurette {
@@ -987,6 +1043,15 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     .home-highlights li {
         border-color: #bdd4e1;
         background: rgba(255, 255, 255, .8);
+    }
+
+    .contact-company {
+        border-color: #bdd4e1;
+        background: #fff;
+    }
+
+    .contact-company-details dt {
+        color: #405d70;
     }
 
     .home-highlight-icon {
