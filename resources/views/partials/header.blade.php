@@ -1,8 +1,11 @@
-<header data-bs-theme="dark">
+<header>
     <link rel="stylesheet" href="{{ asset('fonts/header.css') }}">
-    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
         <div class="container">
             <a class="navbar-brand" href="/"><span style="font-family: 'Montserrat', sans-serif">Beheer</span><span style="color: #34A8EB; font-family: 'Inter', sans-serif">42</span></a>
+            <button class="theme-toggle ms-auto me-2" type="button" hidden>
+                Lichte modus
+            </button>
             <button
                 class="navbar-toggler"
                 type="button"
@@ -10,7 +13,7 @@
                 data-bs-target="#navbarCollapse"
                 aria-controls="navbarCollapse"
                 aria-expanded="false"
-                aria-label="Toggle navigation"
+                aria-label="Navigatie openen of sluiten"
             >
                 <span class="navbar-toggler-icon"></span>
             </button>

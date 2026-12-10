@@ -1,14 +1,13 @@
-<footer class="bg-dark navbar-dark pt-4">
-    <div class="container">
-        <p class="float-end navbar-nav flex-row align-items-center">
-            <a class="nav-link" href="{{ route('terms_and_conditions') }}">Algemene voorwaarden</a>
-            &nbsp;&middot;&nbsp;
-            <a class="nav-link" href="{{ route('privacy') }}">Privacy Statement</a>
-            &nbsp;&middot;&nbsp;
-            <a class="nav-link" href="{{ route('cookies') }}">Cookies</a>
-        </p>
-        <p>
-            <span class="navbar-brand"><span style="font-family: 'Montserrat', sans-serif">Beheer</span><span style="color: #34A8EB; font-family: 'Inter', sans-serif">42</span></span>
-        </p>
+<footer class="site-footer">
+    <div class="container site-footer-inner">
+        <div>
+            <a class="navbar-brand" href="{{ route('home') }}">Beheer<span>42</span></a>
+            <p>De techniek geregeld, samen met jou.</p>
+        </div>
+        <nav class="site-footer-links" aria-label="Juridische informatie">
+            <a href="{{ route('terms_and_conditions') }}">Algemene voorwaarden</a>
+            <a href="{{ route('privacy') }}">Privacy Statement</a>
+            <a href="{{ route('cookies') }}">Cookies</a>
+        </nav>
     </div>
 </footer>

@@ -26,3 +26,4 @@ Thumbs.db
 .gitattributes
 .github/
 package-lock.json
+composer.lock
