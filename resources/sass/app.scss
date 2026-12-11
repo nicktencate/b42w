@@ -17,6 +17,10 @@ body {
     line-height: 1.7;
 }
 
+main {
+    container-type: inline-size;
+}
+
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Montserrat', sans-serif;
     letter-spacing: -.025em;
@@ -660,9 +664,9 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 .home-hero {
     align-items: center;
     gap: clamp(1.5rem, 4vw, 4rem);
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    padding: clamp(1.5rem, 4vw, 4rem) max(clamp(1.5rem, 4vw, 4rem), calc((100vw - 1320px) / 2));
+    width: 100cqw;
+    margin-left: calc(50% - 50cqw);
+    padding: clamp(1.5rem, 4vw, 4rem) max(clamp(1.5rem, 4vw, 4rem), calc((100cqw - 1320px) / 2));
     border: 0;
     border-radius: 0;
     background: radial-gradient(circle at 75% 30%, rgba(52, 168, 235, .24), transparent 40%),
@@ -845,8 +849,8 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 
 .marketing > .section-intro:first-child {
     max-width: none;
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
+    width: 100cqw;
+    margin-left: calc(50% - 50cqw);
     padding: clamp(2rem, 5vw, 4rem) 1.5rem;
     border-bottom: 1px solid #31495c;
     background: radial-gradient(circle at 50% 20%, rgba(52, 168, 235, .18), transparent 55%),
