@@ -1,10 +1,17 @@
 import './bootstrap';
 
+const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
+let savedTheme;
+
 try {
-    if (localStorage.getItem('theme') === 'light') {
-        document.documentElement.dataset.bsTheme = 'light';
-    }
+    savedTheme = localStorage.getItem('theme');
 } catch (error) {}
+
+if (savedTheme !== 'light' && savedTheme !== 'dark') {
+    savedTheme = null;
+}
+
+document.documentElement.dataset.bsTheme = savedTheme || (colorScheme.matches ? 'dark' : 'light');
 
 const themeToggle = document.querySelector('.theme-toggle');
 
@@ -20,6 +27,7 @@ if (themeToggle) {
     themeToggle.hidden = false;
     themeToggle.addEventListener('click', () => {
         const theme = document.documentElement.dataset.bsTheme === 'light' ? 'dark' : 'light';
+        savedTheme = theme;
         document.documentElement.dataset.bsTheme = theme;
         try {
             localStorage.setItem('theme', theme);
@@ -27,3 +35,14 @@ if (themeToggle) {
         updateToggle();
     });
 }
+
+colorScheme.addEventListener('change', (event) => {
+    if (!savedTheme) {
+        document.documentElement.dataset.bsTheme = event.matches ? 'dark' : 'light';
+        if (themeToggle) {
+            const label = event.matches ? 'Lichte modus' : 'Donkere modus';
+            themeToggle.setAttribute('aria-label', label);
+            themeToggle.title = label;
+        }
+    }
+});
