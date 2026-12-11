@@ -93,13 +93,8 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 }
 
 .section-intro > p:last-child,
-.service-card p,
-.featurette .lead {
+.service-card p {
     color: #b7c8d4;
-}
-
-.marketing .col-lg-4 {
-    margin-bottom: 0;
 }
 
 .service-card {
@@ -266,15 +261,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     transform: none;
 }
 
-.contact-card .contact-card-label {
-    margin-bottom: .5rem;
-    color: #76c9f5;
-    font-size: .75rem;
-    font-weight: 700;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-}
-
 .contact-card h2 {
     margin-bottom: .5rem;
 }
@@ -354,34 +340,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     overflow-wrap: anywhere;
 }
 
-.featurette {
-    align-items: center;
-    row-gap: 2rem;
-}
-
-.featurette-heading {
-    margin-top: 0;
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1.15 !important;
-}
-
-.featurette-heading span {
-    display: block;
-    margin-top: .4rem;
-    color: #76c9f5 !important;
-}
-
-.featurette-image {
-    display: block;
-    border-radius: 1rem;
-}
-
-.featurette-divider {
-    margin: 5rem 0;
-    border-color: #3a5261;
-    opacity: .6;
-}
-
 .home-hero {
     position: relative;
     display: grid;
@@ -446,17 +404,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 .home-page a.home-button:focus-visible {
     outline: 2px solid #e9f1f7;
     outline-offset: 3px;
-}
-
-.home-hero-image {
-    min-height: 24rem;
-}
-
-.home-hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    mask-image: linear-gradient(to right, transparent, black 30%);
 }
 
 .home-highlights {
@@ -671,15 +618,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
 @media (max-width: 767.98px) {
     .home-hero {
         grid-template-columns: 1fr;
-    }
-
-    .home-hero-image {
-        min-height: 12rem;
-        max-height: 18rem;
-    }
-
-    .home-hero-image img {
-        mask-image: linear-gradient(to bottom, transparent, black 30%);
     }
 
     .home-highlights {
@@ -1030,8 +968,7 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
         --home-accent: #086799;
     }
 
-    .section-eyebrow,
-    .contact-card .contact-card-label {
+    .section-eyebrow {
         color: #086799;
     }
 
@@ -1100,7 +1037,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     .home-contact > div > p:not(.section-eyebrow),
     .section-intro > p:last-child,
     .service-card p,
-    .featurette .lead,
     .managed-hosting-phase ul {
         color: #405d70;
     }
@@ -1120,10 +1056,6 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     .home-contact {
         border-color: #bdd4e1;
         background: radial-gradient(circle at 90% 0, rgba(52, 168, 235, .18), transparent 50%), #eaf5fb;
-    }
-
-    .featurette-heading span {
-        color: #086799 !important;
     }
 
     .site-footer {
@@ -1156,14 +1088,6 @@ footer {
         padding: 1rem;
     }
 
-    .featurette-divider {
-        margin: 3.5rem 0;
-    }
-
-    footer .float-end {
-        float: none !important;
-        flex-wrap: wrap;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
