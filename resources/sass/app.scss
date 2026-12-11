@@ -36,6 +36,15 @@ a:not(.nav-link):not(.navbar-brand):not(.service-card) {
     letter-spacing: -.04em;
 }
 
+.brand-name {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.brand-number {
+    color: #34A8EB;
+    font-family: 'Inter', sans-serif;
+}
+
 .navbar .nav-link {
     font-size: .9rem;
 }

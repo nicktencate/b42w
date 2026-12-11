@@ -1,5 +1,11 @@
 import './bootstrap';
 
+try {
+    if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.dataset.bsTheme = 'light';
+    }
+} catch (error) {}
+
 const themeToggle = document.querySelector('.theme-toggle');
 
 if (themeToggle) {
