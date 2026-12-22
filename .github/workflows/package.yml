@@ -66,13 +66,48 @@ jobs:
       - name: Create release tarball
         run: tar -czf "${PACKAGE_NAME}.tar.gz" artisan app bootstrap config database public resources routes storage vendor composer.json composer.lock
 
+      - name: Build Debian package
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          dpkg --validate-version "$version"
+          package_root="$(mktemp -d)"
+          trap 'rm -rf "$package_root"' EXIT
+          app_dir="$package_root/opt/beheer42-website"
+          mkdir -p "$package_root/DEBIAN" "$app_dir"
+          cp -a artisan app bootstrap config database public resources routes vendor composer.json composer.lock .env.example "$app_dir/"
+          mkdir -p "$app_dir/storage/app/private" "$app_dir/storage/app/public" \
+            "$app_dir/storage/framework/cache/data" "$app_dir/storage/framework/sessions" \
+            "$app_dir/storage/framework/testing" "$app_dir/storage/framework/views" "$app_dir/storage/logs"
+          cat > "$package_root/DEBIAN/control" <<EOF
+          Package: beheer42-website
+          Version: $version
+          Section: web
+          Priority: optional
+          Architecture: all
+          Maintainer: Beheer42 <security@beheer42.nl>
+          Depends: php8.4-cli, php8.4-mbstring, php8.4-xml, php8.4-curl
+          Recommends: php8.4-pgsql
+          Description: Beheer42 website
+           Laravel application with prebuilt frontend assets and dependencies.
+          EOF
+          dpkg-deb --root-owner-group --build "$package_root" "${PACKAGE_NAME}.deb"
+          dpkg-deb --info "${PACKAGE_NAME}.deb"
+          dpkg-deb --contents "${PACKAGE_NAME}.deb"
+
+      - name: Upload Debian package
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.PACKAGE_NAME }}_debian
+          path: ${{ env.PACKAGE_NAME }}.deb
+          if-no-files-found: error
+
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" "${PACKAGE_NAME}.tar.gz" --repo "$GITHUB_REPOSITORY" --clobber
+            gh release upload "$GITHUB_REF_NAME" "${PACKAGE_NAME}.tar.gz" "${PACKAGE_NAME}.deb" --repo "$GITHUB_REPOSITORY" --clobber
           else
-            gh release create "$GITHUB_REF_NAME" "${PACKAGE_NAME}.tar.gz" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+            gh release create "$GITHUB_REF_NAME" "${PACKAGE_NAME}.tar.gz" "${PACKAGE_NAME}.deb" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
           fi
 
