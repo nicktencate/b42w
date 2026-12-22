@@ -24,6 +24,8 @@ Homestead.yaml
 Thumbs.db
 .editorconfig
 .gitattributes
-.github/
-package-lock.json
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/package.yml
 composer.lock
